@@ -1,5 +1,5 @@
 
-{{ if and (.IsNode) (site.Params.images) }}
+{{ if and (.IsBranch) (site.Params.images) }}
   <meta property="og:image" content="{{ index site.Params.images 0 }}">
 {{ end }}
 
