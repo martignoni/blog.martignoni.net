@@ -30,6 +30,10 @@ jobs:
           fetch-depth: 0
           lfs: false
 
+      - name: Create a local tools directory
+        run: |
+          mkdir -p "${HOME}/.local"
+
       - name: Set environment vars
         id: hugo-release
         run: |
